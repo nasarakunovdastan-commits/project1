@@ -1,0 +1,269 @@
+/* =================================
+HERO
+================================= */
+.about-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(21, 61, 50, 0.92), rgba(21, 61, 50, 0.3)),
+    url("../images/hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+
+  color: #ffffff;
+}
+.about-hero h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(45px, 7vw, 75px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+.about-hero p {
+  max-width: 500px;
+  line-height: 1.7;
+  color: #e5eee9;
+}
+/* =================================
+2. НАША ИСТОРИЯ
+================================= */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+}
+.about-image {
+  height: 450px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.about-text h2 {
+  font-family: "Outfit", sans-serif;
+  color: var(--dark-green);
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 25px;
+}
+.about-text p {
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+/* =================================
+3. ПРЕИМУЩЕСТВА
+================================= */
+.about-advantages {
+  background-color: var(--dark-green);
+  color: #ffffff;
+  padding: 90px 0;
+}
+.about-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.about-title h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 45px;
+  margin-top: 15px;
+}
+.about-advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.about-advantage {
+  padding: 30px 20px;
+  border: 1px solid #456057;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+.about-advantage:hover {
+  background-color: #204c3e;
+  transform: translateY(-5px);
+}
+.about-icon {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+.about-advantage h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+.about-advantage p {
+  color: #c4d2cb;
+  font-size: 13px;
+  line-height: 1.7;
+}
+/* =================================
+4. КОНТАКТЫ
+================================= */
+.contacts-section {
+  background-color: var(--cream);
+}
+.contacts-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+.contacts-heading h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(30px, 5vw, 48px);
+  color: var(--dark-green);
+  margin: 15px 0;
+}
+.contacts-heading p {
+  color: #777777;
+  line-height: 1.7;
+}
+.contacts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+}
+/* =================================
+5. КОНТАКТНАЯ ИНФОРМАЦИЯ
+================================= */
+.contacts-info h3,
+.contact-form h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 25px;
+  color: var(--dark-green);
+  margin-bottom: 30px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+.contact-item > span {
+  font-size: 28px;
+}
+.contact-item strong {
+  color: var(--dark-green);
+  font-size: 15px;
+}
+.contact-item p {
+  color: #777777;
+  font-size: 14px;
+  margin-top: 5px;
+}
+/* =================================
+6. ФОРМА
+================================= */
+.contact-form {
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+}
+.contact-form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--dark-green);
+  margin-bottom: 9px;
+}
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #e1e5df;
+  border-radius: 10px;
+
+  background-color: #fafaf8;
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+  transition: border-color 0.3s;
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: var(--dark-green);
+}
+.contact-form textarea {
+  resize: vertical;
+}
+.contact-form button {
+  border: none;
+  width: 100%;
+}
+.form-message {
+  margin-top: 15px;
+  font-size: 13px;
+  color: var(--dark-green);
+}
+/* =================================
+7. ПЛАНШЕТЫ
+================================= */
+@media (max-width: 900px) {
+  .about-grid {
+    gap: 35px;
+  }
+
+  .about-advantages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contacts-grid {
+    gap: 30px;
+  }
+}
+/* =================================
+8. ТЕЛЕФОНЫ
+================================= */
+@media (max-width: 600px) {
+  .about-hero {
+    min-height: 400px;
+    padding: 60px 0;
+  }
+
+  .about-hero h1 {
+    font-size: 43px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about-image {
+    height: 300px;
+  }
+
+  .about-text h2 {
+    font-size: 32px;
+  }
+
+  .about-advantages {
+    padding: 65px 0;
+  }
+
+  .about-title h2 {
+    font-size: 32px;
+  }
+
+  .about-advantages-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contacts-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-form {
+    padding: 25px 20px;
+  }
+}

@@ -1,0 +1,196 @@
+/* =================================
+HERO — ПЕРВЫЙ ЭКРАН
+================================= */
+.destinations-hero {
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(21, 61, 50, 0.92), rgba(21, 61, 50, 0.35)),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+.destinations-hero h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(45px, 7vw, 75px);
+  line-height: 1.05;
+  margin-bottom: 25px;
+}
+.destinations-hero p {
+  max-width: 500px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #e5eee9;
+}
+/* =================================
+2. СЕКЦИЯ НАПРАВЛЕНИЙ
+================================= */
+.destinations-section {
+  background-color: var(--cream);
+}
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+/* =================================
+3. КАРТОЧКИ НАПРАВЛЕНИЙ
+================================= */
+.destination-item {
+  position: relative;
+  min-height: 450px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--dark-green);
+  transition: transform 0.3s ease;
+}
+.destination-item:hover {
+  transform: translateY(-7px);
+}
+.destination-item img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+.destination-item:hover img {
+  transform: scale(1.07);
+}
+/* =================================
+4. ИНФОРМАЦИЯ НА КАРТОЧКЕ
+================================= */
+.destination-item-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px;
+
+  color: #ffffff;
+
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+}
+.destination-item-info span {
+  display: inline-block;
+  font-size: 12px;
+  color: var(--light-green);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.destination-item-info h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+.destination-item-info p {
+  max-width: 400px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #e5eee9;
+  margin-bottom: 20px;
+}
+.destination-item-info a {
+  display: inline-block;
+  color: var(--orange);
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+.destination-item-info a:hover {
+  color: #ffffff;
+  transform: translateX(5px);
+}
+/* =================================
+5. CTA — ПРИЗЫВ К ДЕЙСТВИЮ
+================================= */
+.destinations-cta {
+  background-color: var(--light-green);
+  text-align: center;
+  padding: 90px 20px;
+}
+.destinations-cta h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(30px, 5vw, 48px);
+  color: var(--dark-green);
+  margin-bottom: 20px;
+}
+.destinations-cta p {
+  max-width: 550px;
+  margin: 0 auto 30px;
+  color: #40594a;
+  line-height: 1.7;
+}
+.destinations-cta .button-primary {
+  background-color: var(--dark-green);
+}
+.destinations-cta .button-primary:hover {
+  background-color: var(--orange);
+}
+/* =================================
+6. ПЛАНШЕТЫ
+================================= */
+@media (max-width: 900px) {
+  .destinations-grid {
+    gap: 20px;
+  }
+
+  .destination-item,
+  .destination-item img {
+    min-height: 400px;
+    height: 400px;
+  }
+
+  .destination-item-info {
+    padding: 25px;
+  }
+
+  .destination-item-info h3 {
+    font-size: 27px;
+  }
+}
+/* =================================
+7. МОБИЛЬНАЯ ВЕРСИЯ
+================================= */
+@media (max-width: 600px) {
+  .destinations-hero {
+    min-height: 400px;
+    padding: 60px 0;
+  }
+
+  .destinations-hero h1 {
+    font-size: 43px;
+  }
+
+  .destinations-hero p {
+    font-size: 14px;
+  }
+
+  .destinations-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .destination-item,
+  .destination-item img {
+    height: 400px;
+    min-height: 400px;
+  }
+
+  .destination-item-info {
+    padding: 25px;
+  }
+
+  .destination-item-info h3 {
+    font-size: 27px;
+  }
+
+  .destination-item-info p {
+    font-size: 13px;
+  }
+
+  .destinations-cta {
+    padding: 65px 20px;
+  }
+}

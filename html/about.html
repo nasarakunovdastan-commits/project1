@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>О нас | Nomad Travel</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/about.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header-content">
+        <a href="index.html" class="logo">NOMADTRAVEL.</a>
+
+        <nav class="navigation" id="navigation">
+          <a href="index.html" class="nav-link">Главная</a>
+          <a href="destinations.html" class="nav-link">Направления</a>
+          <a href="tours.html" class="nav-link">Туры</a>
+          <a href="about.html" class="nav-link active">О нас</a>
+        </nav>
+
+        <a href="#contacts" class="header-button"> Связаться с нами </a>
+
+        <button class="menu-button" id="menu-button">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="about-hero">
+        <div class="container">
+          <span class="section-label">ЗНАКОМСТВО С NOMAD TRAVEL</span>
+
+          <h1>
+            Мы открываем<br />
+            Кыргызстан
+          </h1>
+
+          <p>
+            Наша цель — показать тебе настоящую красоту Кыргызстана и подарить
+            незабываемые впечатления.
+          </p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section-padding about-section">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img src="../images/hero.jpg" alt="Горы Кыргызстана" />
+          </div>
+
+          <div class="about-text">
+            <span class="section-label">НАША ИСТОРИЯ</span>
+
+            <h2>Путешествия, которые объединяют</h2>
+
+            <p>
+              Nomad Travel — туристический проект, посвящённый путешествиям по
+              Кыргызстану.
+            </p>
+
+            <p>
+              Мы хотим познакомить людей с удивительными местами нашей страны:
+              высокогорными озёрами, величественными горами и культурой
+              кочевников.
+            </p>
+
+            <p>
+              Для нас путешествие — это не просто поездка. Это новые знакомства,
+              эмоции и воспоминания.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADVANTAGES -->
+      <section class="about-advantages">
+        <div class="container">
+          <div class="about-title">
+            <span class="section-label">ПОЧЕМУ NOMAD TRAVEL</span>
+            <h2>Путешествуй с нами</h2>
+          </div>
+
+          <div class="about-advantages-grid">
+            <div class="about-advantage">
+              <div class="about-icon">🏔️</div>
+              <h3>Уникальные места</h3>
+              <p>Открываем самые красивые уголки Кыргызстана.</p>
+            </div>
+
+            <div class="about-advantage">
+              <div class="about-icon">🧭</div>
+              <h3>Интересные маршруты</h3>
+              <p>Помогаем находить новые места и приключения.</p>
+            </div>
+
+            <div class="about-advantage">
+              <div class="about-icon">🤝</div>
+              <h3>Новые знакомства</h3>
+              <p>Путешествуй, общайся и находи единомышленников.</p>
+            </div>
+
+            <div class="about-advantage">
+              <div class="about-icon">❤️</div>
+              <h3>Яркие впечатления</h3>
+              <p>Создавай воспоминания, которые останутся надолго.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTS -->
+      <section class="section-padding contacts-section" id="contacts">
+        <div class="container">
+          <div class="contacts-heading">
+            <span class="section-label">МЫ НА СВЯЗИ</span>
+            <h2>Давай планировать путешествие!</h2>
+            <p>Оставь заявку, и мы обсудим твоё следующее приключение.</p>
+          </div>
+
+          <div class="contacts-grid">
+            <!-- CONTACT INFO -->
+            <div class="contacts-info">
+              <h3>Свяжись с нами</h3>
+
+              <div class="contact-item">
+                <span>📞</span>
+                <div>
+                  <strong>Телефон</strong>
+                  <p>+996 700 000 000</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>✉️</span>
+                <div>
+                  <strong>Email</strong>
+                  <p>nomadtravel@example.com</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <span>📍</span>
+                <div>
+                  <strong>Местоположение</strong>
+                  <p>Бишкек, Кыргызстан</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CONTACT FORM -->
+            <form class="contact-form" id="contact-form">
+              <h3>Оставить заявку</h3>
+
+              <label for="name">Твоё имя</label>
+              <input
+                type="text"
+                id="name"
+                placeholder="Например, Дастан"
+                required
+              />
+
+              <label for="phone">Номер телефона</label>
+              <input
+                type="tel"
+                id="phone"
+                placeholder="+996 XXX XXX XXX"
+                required
+              />
+
+              <label for="tour">Какой тур интересует?</label>
+
+              <select id="tour" required>
+                <option value="">Выбери направление</option>
+                <option value="Иссык-Куль">Иссык-Куль</option>
+                <option value="Сон-Куль">Сон-Куль</option>
+                <option value="Кель-Суу">Кель-Суу</option>
+                <option value="Джети-Огуз">Джети-Огуз</option>
+              </select>
+
+              <label for="message">Сообщение</label>
+
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="Расскажи о своих пожеланиях..."
+              ></textarea>
+
+              <button type="submit" class="button-primary">
+                Отправить заявку
+              </button>
+
+              <p class="form-message" id="form-message"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <a href="index.html" class="logo">NOMADTRAVEL.</a>
+
+            <p>
+              Открывай Кыргызстан вместе с нами. Твои приключения начинаются
+              здесь.
+            </p>
+          </div>
+
+          <div class="footer-column">
+            <h3>Навигация</h3>
+            <a href="index.html">Главная</a>
+            <a href="destinations.html">Направления</a>
+            <a href="tours.html">Туры</a>
+            <a href="about.html">О нас</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Контакты</h3>
+            <a href="#contacts">Связаться с нами</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 Nomad Travel. Все права защищены.
+        </div>
+      </div>
+    </footer>
+  </body>
+  <script src="../js/main.js"></script>
+  <script src="../js/about.js"></script>
+</html>

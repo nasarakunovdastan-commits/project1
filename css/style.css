@@ -1,0 +1,240 @@
+:root {
+  --dark-green: #153d32;
+  --light-green: #b9d7a9;
+  --cream: #f4f1e8;
+  --orange: #ff7048;
+  --dark: #242b28;
+  --white: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "DM Sans", sans-serif;
+  background-color: var(--cream);
+  color: var(--dark);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* ===== 2. Шапка сайта ===== */
+.header {
+  width: 100%;
+  background-color: var(--cream);
+  position: relative;
+  z-index: 100;
+}
+.header-content {
+  min-height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: "Outfit", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+  color: var(--dark-green);
+  letter-spacing: -1px;
+}
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.nav-link {
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: var(--orange);
+}
+.header-button {
+  background-color: var(--dark-green);
+  color: var(--white);
+  padding: 13px 22px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.header-button:hover {
+  background-color: var(--orange);
+}
+.menu-button {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--dark-green);
+}
+/* ===== 3. Общие кнопки ===== */
+.button-primary,
+.button-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 25px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+.button-primary {
+  background-color: var(--orange);
+  color: var(--white);
+}
+.button-primary:hover {
+  background-color: #e85c36;
+  transform: translateY(-3px);
+}
+.button-secondary {
+  border: 1px solid var(--white);
+  color: var(--white);
+}
+.button-secondary:hover {
+  background-color: var(--white);
+  color: var(--dark-green);
+}
+/* ===== 4. Общие настройки секций ===== */
+.section-padding {
+  padding: 100px 0;
+}
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+}
+.section-label {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+.section-heading h2 {
+  font-family: "Outfit", sans-serif;
+  color: var(--dark-green);
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.1;
+}
+.text-link {
+  color: var(--dark-green);
+  font-weight: 700;
+  border-bottom: 2px solid var(--orange);
+  padding-bottom: 5px;
+}
+/* ===== 5. Подвал сайта ===== */
+.footer {
+  background-color: var(--dark-green);
+  color: var(--white);
+  padding: 70px 0 25px;
+}
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 50px;
+}
+.footer-brand .logo {
+  color: var(--white);
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.footer-brand p {
+  max-width: 300px;
+  color: #c4d2cb;
+  line-height: 1.7;
+  font-size: 14px;
+}
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.footer-column a {
+  display: block;
+  color: #c4d2cb;
+  font-size: 14px;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+.footer-column a:hover {
+  color: var(--orange);
+}
+.footer-bottom {
+  border-top: 1px solid #456057;
+  padding-top: 25px;
+  color: #c4d2cb;
+  font-size: 13px;
+}
+
+/* ===== 6. Адаптация для телефона ===== */
+@media (max-width: 768px) {
+  CSS .header-content {
+    min-height: 70px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: var(--cream);
+    padding: 25px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .navigation.active {
+    display: flex;
+  }
+
+  .header-button {
+    display: none;
+  }
+
+  .section-padding {
+    padding: 65px 0;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
