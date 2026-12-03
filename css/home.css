@@ -426,67 +426,52 @@
 .destination-card:hover img {
   transform: scale(1.08);
 }
-* POPULAR TOURS SLIDER */
+/* SWIPER POPULAR TOURS */ 
 
-.tours-slider {
-width: 100%;
-overflow: hidden;
+.popular-tours-swiper {
+    position: relative;
+    width: 100%;
+    padding: 10px 0 65px;
+    overflow: hidden;
 }
 
-.tours-preview-grid {
-display: flex;
-gap: 24px;
-transition: transform 0.6s ease;
-will-change: transform;
+.popular-tours-swiper .swiper-slide {
+    height: auto;
+    box-sizing: border-box;
 }
 
-.tour-preview-card {
-flex: 0 0 calc((100% - 48px) / 3);
-min-width: 0;
-overflow: hidden;
+.popular-tours-swiper .tour-preview-card {
+    flex: none;
+    width: auto;
 }
 
-/* SLIDER BUTTONS */
+/* ARROWS */
 
-.slider-controls {
-display: flex;
-justify-content: center;
-gap: 15px;
-margin-top: 30px;
+.popular-tours-swiper .swiper-button-prev,
+.popular-tours-swiper .swiper-button-next {
+    width: 42px;
+    height: 42px;
+    color: #153D32;
+    background: #FFFFFF;
+    border-radius: 50%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
 }
 
-.slider-controls button {
-width: 45px;
-height: 45px;
-border: none;
-border-radius: 50%;
-background: #153D32;
-color: #FFFFFF;
-font-size: 20px;
-cursor: pointer;
-transition: 0.3s ease;
+.popular-tours-swiper .swiper-button-prev::after,
+.popular-tours-swiper .swiper-button-next::after {
+    font-size: 16px;
+    font-weight: bold;
 }
 
-.slider-controls button:hover {
-background: #FF7048;
-transform: scale(1.1);
+/* FRACTION PAGINATION */
+
+.popular-tours-swiper .swiper-pagination {
+    bottom: 15px;
+    color: #153D32;
+    font-size: 16px;
+    font-weight: 600;
 }
 
-/* TABLET */
-
-@media (max-width: 900px) {
-.tour-preview-card {
-flex: 0 0 calc((100% - 24px) / 2);
-}
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-.tours-preview-grid {
-gap: 16px;
-}
-.tour-preview-card {
-    flex: 0 0 100%;
-}
+.popular-tours-swiper .swiper-pagination-current {
+    color: #FF7048;
 }

@@ -6,6 +6,7 @@
     <title>Nomad Travel — Открой Кыргызстан</title>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/home.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
   </head>
   <body>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,7 +16,6 @@
       rel="stylesheet"
     />
 
-    <!-- HEADER -->
     <header class="header">
       <div class="container header-content">
         <a href="index.html" class="logo"> NOMAD<span>TRAVEL.</span> </a>
@@ -44,7 +44,6 @@
       </div>
     </header>
 
-    <!-- HERO SECTION -->
     <main>
       <section class="hero">
         <div class="hero-overlay"></div>
@@ -100,7 +99,6 @@
         </div>
       </section>
 
-      <!-- DESTINATIONS SECTION -->
       <section class="destinations section-padding">
         <div class="container">
           <div class="section-heading">
@@ -158,7 +156,6 @@
         </div>
       </section>
 
-      <!-- WHY US SECTION -->
       <section class="advantages section-padding">
         <div class="container">
           <div class="section-heading">
@@ -196,78 +193,78 @@
         </div>
       </section>
 
-      <!-- POPULAR TOURS SECTION -->
       <section class="popular-tours section-padding">
-        <div class="container">
-          <div class="section-heading">
+    <div class="container">
+
+        <div class="section-heading">
             <div>
-              <span class="section-label">ВЫБИРАЙ СВОЁ ПРИКЛЮЧЕНИЕ</span>
-              <h2>Популярные туры</h2>
+                <span class="section-label">ВЫБИРАЙ СВОЁ ПРИКЛЮЧЕНИЕ</span>
+                <h2>Популярные туры</h2>
             </div>
 
-            <a href="tours.html" class="text-link"> Все туры → </a>
-          </div>
-
-          <div class="tours-slider">
-            <div class="tours-preview-grid" id="popular-tours-track">
-              <article class="tour-preview-card">
-                <img src="../images/issyk-kul.jpg" alt="Тур на Иссык-Куль" />
-
-                <div class="tour-preview-info">
-                  <span>3 ДНЯ · ЛЁГКИЙ</span>
-                  <h3>Летний Иссык-Куль</h3>
-                  <p>От 8 500 сом / человек</p>
-                  <a href="tours.html">Подробнее →</a>
-                </div>
-              </article>
-
-              <article class="tour-preview-card">
-                <img src="../images/son-kul.jpg" alt="Тур на Сон-Кол" />
-
-                <div class="tour-preview-info">
-                  <span>4 ДНЯ · СРЕДНИЙ</span>
-                  <h3>Приключение на Сон-Куле</h3>
-                  <p>От 14 000 сом / человек</p>
-                  <a href="tours.html">Подробнее →</a>
-                </div>
-              </article>
-
-              <article class="tour-preview-card">
-                <img src="../images/kel-suu.jpg" alt="Поход к Кель-Суу" />
-
-                <div class="tour-preview-info">
-                  <span>5 ДНЕЙ · СЛОЖНЫЙ</span>
-                  <h3>Поход к Кель-Суу</h3>
-                  <p>От 18 000 сом / человек</p>
-                  <a href="tours.html">Подробнее →</a>
-                </div>
-              </article>
-
-              <article class="tour-preview-card">
-                <img src="../images/jeti-oguz.jpg" alt="Джети-Огуз" />
-                <div class="tour-preview-info">
-                  <span>2 ДНЯ · СРЕДНИЙ</span>
-                  <h3>Путешествие в Джети-Огуз</h3>
-                  <p>От 7 000 сом / человек</p>
-                  <a href="tours.html">Подробнее →</a>
-                </div>
-              </article>
-            </div>
-
-            <div class="slider-controls">
-              <button id="tour-prev" aria-label="Предыдущие туры">
-                &#10094;
-              </button>
-
-              <button id="tour-next" aria-label="Следующие туры">
-                &#10095;
-              </button>
-            </div>
-          </div>
+            <a href="tours.html" class="text-link">Все туры →</a>
         </div>
-      </section>
 
-      <!-- CALL TO ACTION -->
+        <div class="swiper popular-tours-swiper">
+
+            <div class="swiper-wrapper">
+
+                <article class="tour-preview-card swiper-slide">
+                    <img src="../images/issyk-kul.jpg" alt="Тур на Иссык-Куль">
+
+                    <div class="tour-preview-info">
+                        <span>3 ДНЯ · ЛЁГКИЙ</span>
+                        <h3>Летний Иссык-Куль</h3>
+                        <p>От 8 500 сом / человек</p>
+                        <a href="tours.html">Подробнее →</a>
+                    </div>
+                </article>
+
+                <article class="tour-preview-card swiper-slide">
+                    <img src="../images/son-kul.jpg" alt="Тур на Сон-Куль">
+
+                    <div class="tour-preview-info">
+                        <span>4 ДНЯ · СРЕДНИЙ</span>
+                        <h3>Приключение на Сон-Куле</h3>
+                        <p>От 14 000 сом / человек</p>
+                        <a href="tours.html">Подробнее →</a>
+                    </div>
+                </article>
+
+                <article class="tour-preview-card swiper-slide">
+                    <img src="../images/kel-suu.jpg" alt="Поход к Кель-Суу">
+
+                    <div class="tour-preview-info">
+                        <span>5 ДНЕЙ · СЛОЖНЫЙ</span>
+                        <h3>Поход к Кель-Суу</h3>
+                        <p>От 18 000 сом / человек</p>
+                        <a href="tours.html">Подробнее →</a>
+                    </div>
+                </article>
+
+                <article class="tour-preview-card swiper-slide">
+                    <img src="../images/jeti-oguz.jpg" alt="Джети-Огуз">
+
+                    <div class="tour-preview-info">
+                        <span>2 ДНЯ · СРЕДНИЙ</span>
+                        <h3>Путешествие в Джети-Огуз</h3>
+                        <p>От 7 000 сом / человек</p>
+                        <a href="tours.html">Подробнее →</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Стрелки и счётчик -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-pagination"></div>
+
+        </div>
+
+    </div>
+</section>
+
       <section class="cta-section">
         <div class="container cta-content">
           <span class="section-label">ТВОЁ ПРИКЛЮЧЕНИЕ ЖДЁТ</span>
@@ -287,7 +284,6 @@
       </section>
     </main>
 
-    <!-- FOOTER -->
     <footer class="footer">
       <div class="container footer-content">
         <div class="footer-brand">
@@ -320,5 +316,6 @@
       </div>
     </footer>
   </body>
-  <script src="../js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="../js/main.js"></script>
 </html>

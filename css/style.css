@@ -36,7 +36,6 @@ img {
   max-width: 1200px;
   margin: 0 auto;
 }
-/* ===== 2. Шапка сайта ===== */
 .header {
   width: 100%;
   background-color: var(--cream);
@@ -89,7 +88,6 @@ img {
   font-size: 28px;
   color: var(--dark-green);
 }
-/* ===== 3. Общие кнопки ===== */
 .button-primary,
 .button-secondary {
   display: inline-flex;
@@ -117,7 +115,6 @@ img {
   background-color: var(--white);
   color: var(--dark-green);
 }
-/* ===== 4. Общие настройки секций ===== */
 .section-padding {
   padding: 100px 0;
 }
@@ -147,7 +144,6 @@ img {
   border-bottom: 2px solid var(--orange);
   padding-bottom: 5px;
 }
-/* ===== 5. Подвал сайта ===== */
 .footer {
   background-color: var(--dark-green);
   color: var(--white);
@@ -191,7 +187,6 @@ img {
   font-size: 13px;
 }
 
-/* ===== 6. Адаптация для телефона ===== */
 @media (max-width: 768px) {
   CSS .header-content {
     min-height: 70px;

@@ -1,6 +1,3 @@
-/* =================================
-HERO
-================================= */
 .about-hero {
   min-height: 430px;
   display: flex;
@@ -25,9 +22,6 @@ HERO
   line-height: 1.7;
   color: #e5eee9;
 }
-/* =================================
-2. НАША ИСТОРИЯ
-================================= */
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -57,9 +51,6 @@ HERO
   line-height: 1.9;
   margin-bottom: 15px;
 }
-/* =================================
-3. ПРЕИМУЩЕСТВА
-================================= */
 .about-advantages {
   background-color: var(--dark-green);
   color: #ffffff;
@@ -103,9 +94,6 @@ HERO
   font-size: 13px;
   line-height: 1.7;
 }
-/* =================================
-4. КОНТАКТЫ
-================================= */
 .contacts-section {
   background-color: var(--cream);
 }
@@ -128,9 +116,6 @@ HERO
   grid-template-columns: 1fr 1.2fr;
   gap: 60px;
 }
-/* =================================
-5. КОНТАКТНАЯ ИНФОРМАЦИЯ
-================================= */
 .contacts-info h3,
 .contact-form h3 {
   font-family: "Outfit", sans-serif;
@@ -156,9 +141,6 @@ HERO
   font-size: 14px;
   margin-top: 5px;
 }
-/* =================================
-6. ФОРМА
-================================= */
 .contact-form {
   background-color: #ffffff;
   padding: 35px;
@@ -204,9 +186,6 @@ HERO
   font-size: 13px;
   color: var(--dark-green);
 }
-/* =================================
-7. ПЛАНШЕТЫ
-================================= */
 @media (max-width: 900px) {
   .about-grid {
     gap: 35px;
@@ -220,9 +199,6 @@ HERO
     gap: 30px;
   }
 }
-/* =================================
-8. ТЕЛЕФОНЫ
-================================= */
 @media (max-width: 600px) {
   .about-hero {
     min-height: 400px;
